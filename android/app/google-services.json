@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1040071765455",
+    "project_id": "levilink-2c3b6",
+    "storage_bucket": "levilink-2c3b6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1040071765455:android:9cc348f9222a061f54b6ba",
+        "android_client_info": {
+          "package_name": "com.example.levilink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXNvO4LdDoYWsqxwKKhms_nFZccljHMjw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
